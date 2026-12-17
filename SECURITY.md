@@ -7,14 +7,15 @@ are not a supported production distribution.
 
 ## Report a vulnerability
 
-Email [security-oss@tether.io](mailto:security-oss@tether.io). Do not open a
-public issue for a suspected vulnerability and do not include live seeds,
+Report it through our [Bug Bounty program](https://tether.io/bug-bounty/). Do not
+open a public issue for a suspected vulnerability and do not include live seeds,
 private infrastructure details, or production artifacts.
 
 Include the affected version and runtime, operating system, impact, minimal
 reproduction, and whether seed material or stored artifacts may have been
-exposed. We will acknowledge the report within five working days. Coordination
-and disclosure may use a private GitHub Security Advisory.
+exposed. Coordination and disclosure may use a private GitHub Security Advisory.
+
+Due to a high volume of automated and AI-generated submissions, we can only reply to valid reports.
 
 ## Operator precautions
 
